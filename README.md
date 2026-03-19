@@ -126,3 +126,26 @@ GET /api/v1/addresses/nearby?latitude=14.5995&longitude=120.9842&distance_km=10
 | DATABASE_URL | `sqlite:///./address_book.db` | Database connection string |
 | LOG_LEVEL | `INFO` | Logging level |
 ```
+
+## Running with Docker
+
+### 1. Make sure Docker Desktop is installed and running
+Download from **docker.com/products/docker-desktop**
+
+### 2. Build the image
+```bash
+docker build -t address-book .
+```
+
+### 3. Run the container
+```bash
+docker run -p 8000:8000 address-book
+```
+
+### 4. Open the API docs
+```
+http://127.0.0.1:8000/docs
+```
+
+### Stopping the container
+Press `Ctrl + C` in the terminal to stop it.
